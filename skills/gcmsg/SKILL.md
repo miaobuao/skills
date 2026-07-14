@@ -68,7 +68,7 @@ If no issues are found, proceed to drafting the commit message.
 
 ### 5. Draft the commit message
 
-Follow conventions: `type: brief description`
+Follow conventions: `type: description`
 
 Common types:
 - `feat:` — new feature
@@ -89,7 +89,7 @@ Rules:
 If the change is breaking, use one of these forms:
 
 ```
-# Exclamation mark after type/scope
+# Exclamation mark after type
 refactor!: remove deprecated endpoint
 
 # OR: BREAKING CHANGE footer
